@@ -171,6 +171,7 @@ Other tools that work with or within the nu language ecosystem.
 
 - [ansible](https://github.com/Yethal/ansible-role-nushell): Ansible role that installs nushell on your server.
 - [atuin](https://github.com/ellie/atuin): 🐢 Magical shell history.
+- [autonym](https://github.com/manic-systems/autonym): Interactive alias generator for nushell. Autonym finds the commands you run frequently, then proposes 2-5 letter aliases for them. Enable the ones you like, and nushell will automatically pull them in at next startup.
 - [broot](https://github.com/Canop/broot): A new way to see and navigate directory trees.
 - [bru](https://github.com/selfagency/bru): A Nushell wrapper for Homebrew.
 - [carapace-bin](https://github.com/carapace-sh/carapace-bin): multi-shell multi-command argument completer
@@ -183,7 +184,8 @@ Other tools that work with or within the nu language ecosystem.
 - [Dorothy](https://github.com/bevry/dorothy): 🧙‍♀️ Bring your dotfile commands and configuration to any shell, including Nu, Fish, Zsh, Bash.
 - [GitHub Action](https://github.com/marketplace/actions/setup-nu): A GitHub action that runs nushell in your CI.
 - [http-nu](https://github.com/cablehead/http-nu): A lightweight HTTP server that runs embedded Nushell closures. Built on the high-performance hyper crate, it enables creating web endpoints with Nu syntax for request handling, static file serving, and streaming responses - all in a single binary.
-- [intelli-shell](https://github.com/lasantosr/intelli-shell) - Manage command templates/snippets with dynamic completions and AI integration.
+- [inshellah](https://github.com/manic-systems/inshellah): The last word in nushell completions. Indexes completions from manpages, native generators, and --help output, then serves them to nushell's external completer.
+- [intelli-shell](https://github.com/lasantosr/intelli-shell): Manage command templates/snippets with dynamic completions and AI integration.
 - [jc](https://github.com/kellyjonbrazil/jc): A collection of parsers for common unix tools that outputs JSON for easy import into nushell with `from json`.
 - [Milestone Action](https://github.com/hustcer/milestone-action): A Github action powered by Nushell to create, close, delete milestones and set milestone to merged PRs or closed issues.
 - [mise](https://mise.jdx.dev/): A development environment setup tool (dev tools, env vars, task runner) that integrates with Nushell.
