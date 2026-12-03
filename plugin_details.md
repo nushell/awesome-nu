@@ -31,7 +31,7 @@
 |[nu_plugin_handlebars](https://github.com/idanarye/nu_plugin_handlebars)|0.4.0|An `handlebars` command for Nushell for rendering Nu values using Handlebars templates|⚠️0.117.0|⚠️0.117.0|
 |[nu_plugin_hashes](https://github.com/ArmoredPony/nu_plugin_hashes)|0.1.9|A Nushell plugin that adds 63 cryptographic hash functions from Hashes project|⚠️0.107.0|⚠️0.107.0|
 |[nu_plugin_hcl](https://github.com/Yethal/nu_plugin_hcl)|0.106.0|A nushell plugin for parsing Hashicorp Configuration Language file format|⚠️0.106.0|⚠️0.106.0|
-|[nu_plugin_highlight](https://github.com/cptpiepmatz/nu-plugin-highlight)|1.4.17+0.115.1|A nushell plugin for syntax highlighting|⚠️0.115.1|⚠️0.115.1|
+|[nu_plugin_highlight](https://github.com/cptpiepmatz/nu-plugin-highlight)|1.4.18+0.117.0|A nushell plugin for syntax highlighting|⚠️0.117.0|⚠️0.117.0|
 |[nu_plugin_hmac](https://github.com/fnuttens/nu_plugin_hmac)|0.27.0|A HMAC sealing plugin for Nushell|⚠️0.113.0|⚠️0.113.0|
 |[nu_plugin_image](https://github.com/FMotalleb/nu_plugin_image)|0.116.0|A nushell plugin to open png images in the shell and save ansi string as images (like tables or ...)|⚠️0.116.0|⚠️0.116.0|
 |[nu_plugin_inc](https://github.com/nushell/nushell/tree/main/crates/nu_plugin_inc)|{workspace: true}|A version incrementer plugin for Nushell|⛔0.0.0|⛔0.0.0|
@@ -49,12 +49,12 @@
 |[nu_plugin_nuplot](https://github.com/gtnebel/nu_plugin_nuplot)|0.2.8|nuplot builds interactive charts from your data that are opened inside the web browser.|⚠️0.116.0|⚠️0.116.0|
 |[nu_plugin_nupsql](https://gitlab.com/HertelP/nu_plugin_nupsql)|1.0.0|A nushell plugin to query postgres databases|⚠️^0.109.0|⚠️^0.109.0|
 |[nu_plugin_nuts](https://github.com/dam4rus/nu_plugin_nuts)|0.1.2|Blazingly fast Nats client as a nushell plugin|⚠️0.110.0|⚠️0.110.0|
-|[nu_plugin_parquet](https://github.com/fdncred/nu_plugin_parquet)|0.26.0|nu plugin to add parquet support|⚠️0.116.1|⚠️0.116.1|
+|[nu_plugin_parquet](https://github.com/fdncred/nu_plugin_parquet)|0.27.0|nu plugin to add parquet support|⚠️0.117.0|⚠️0.117.0|
 |[nu_plugin_periodic_table](https://github.com/JosephTLyons/nu_plugin_periodic_table)|0.2.13|A periodic table of elements plugin for Nushell|⚠️0.116.0|⚠️0.116.0|
 |[nu_plugin_plist](https://github.com/ainvaltin/nu_plugin_plist)|0.1.0|Nushell plist and base85 plugin implemented in Go.|⚠️0.94.0|⚠️0.94.0|
 |[nu_plugin_plist](https://github.com/ayax79/nu_plugin_plist)|0.96.0|Plist parsing for nushell|⚠️0.96|⚠️0.96|
 |[nu_plugin_plot](https://github.com/Euphrasiologist/nu_plugin_plot)|0.103.0|Plot graphs in nushell using numerical lists.|⚠️0.105.0|⚠️0.105.0|
-|[nu_plugin_plotters](https://github.com/cptpiepmatz/nu-jupyter-kernel/tree/main/crates/nu_plugin_plotters)|0.2.5+0.111.0|A nushell plugin for for plotting charts|⛔0.0.0|⛔0.0.0|
+|[nu_plugin_plotters](https://github.com/cptpiepmatz/nu-jupyter-kernel/tree/main/crates/nu_plugin_plotters)|0.2.6+0.117.0|A nushell plugin for for plotting charts|⛔0.0.0|⛔0.0.0|
 |[nu_plugin_pnet](https://github.com/fdncred/nu_plugin_pnet)|1.7.0|A nushell plugin for enumerating network interfaces in a platform-agnostic way|⚠️0.97.2|⚠️0.97.2|
 |[nu_plugin_port_extension](https://github.com/FMotalleb/nu_plugin_port_extension)|0.116.0|A nushell plugin to list all active connections and scanning ports on a target address|⚠️0.116.0|⚠️0.116.0|
 |[nu_plugin_prometheus](https://github.com/drbrain/nu_plugin_prometheus)|0.15.0|A nushell plugin for querying prometheus|⚠️0.117|⚠️0.117|
@@ -78,4 +78,4 @@
 |[nu_plugin_zstdsep](https://github.com/kazu/seekzstdsep)|0.2.2|A Nushell plugin for seekable, separator-aware zstd files(jsonl, csv, logfmt)|⚠️0.115.1|⚠️0.115.1|
 |issue in config file for (https://github.com/casedami/nu_plugin_todu/)|0.0||⛔0.0|⛔0.0|
 
-last update at `2026-11-25 11:56:26 +00:00`
+last update at `2026-12-03 01:22:50 +00:00`
