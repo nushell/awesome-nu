@@ -155,6 +155,12 @@ You can find some examples about how to create and use scripts in the [Nushell S
 - [wi](https://github.com/phoenixr-codes/wi): A linguist wrapper for the terminal.
 - [wolframalpha](https://github.com/nushell/nu_scripts/blob/main/sourced/api_wrappers/wolframalpha.nu): WolframAlpha API wrapper.
 
+## Tutorials
+
+Teaching tools that will help you master Nushell in no time!
+
+- [Nushell course](https://blog.stormlantern.nl/lessons/nushell/): Nushell course on real Linux in browser tab
+  
 ## Custom Completions
 
 You can find some examples about how to create and use custom completions in the [Nushell Custom Completions](https://www.nushell.sh/book/custom_completions.html) page.
