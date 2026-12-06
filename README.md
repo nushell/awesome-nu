@@ -147,6 +147,7 @@ You can find some examples about how to create and use scripts in the [Nushell S
 - [powerline.nu](https://github.com/fj0r/powerline.nu): Powerline prompt for nushell.
 - [refreshenv](https://github.com/Sanceilaks/nu-refreshenv-win): Refresh PATH on Windows like in chocolatey.
 - [rust_ast.nu](https://github.com/graves/nu_rust_ast): Harvest symbols from Rust projects into structured Nushell records.
+- [SocialMediaScraper](https://github.com/shisan12323/nu_scripts/tree/17db395f486083fba97e8d07c427a3f4c46dbe6a/modules/socialmediascraper): Linux Nu commands for offline operation discovery, schema inspection and synthetic request previews through an installed Node MCP client; no paid execution is exposed.
 - [terraform-importer.nu](https://github.com/Yethal/terraform-importer): Automatically import resources into your Terraform state.
 - [todo.nu](https://github.com/fj0r/todo.nu): Yet another TODO, but nu.
 - [ultimate_extractor](https://github.com/nushell/nu_scripts/blob/main/modules/data_extraction/ultimate_extractor.nu): Function to extract archives with different extensions.
