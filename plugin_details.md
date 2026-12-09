@@ -12,7 +12,7 @@
 |[nu_plugin_ccl](https://github.com/punund/nu_plugin_ccl)|0.1.0+0.111.0|A Nushell plugin for CCL format support|⚠️0.111.0|⚠️0.111.0|
 |[nu_plugin_charton](https://github.com/wangjiawen2013/charton/tree/main/nu_plugin_charton)|0.7.1|Nushell plugin for charton: turn pipeline tables into charts|⚠️0.116.0|⚠️0.116.0|
 |[nu_plugin_clipboard](https://github.com/FMotalleb/nu_plugin_clipboard)|0.110.0|A nushell plugin to copy text into clipboard or get text from it.|⚠️0.110.0|⚠️0.110.0|
-|[nu_plugin_compress](https://github.com/yybit/nu_plugin_compress)|0.2.11|A nushell plugin for compression and decompression, supporting zstd, gzip, bzip2, and xz.|⚠️0.115.1|⚠️0.115.1|
+|[nu_plugin_compress](https://github.com/yybit/nu_plugin_compress)|0.2.11|A nushell plugin for compression and decompression, supporting zstd, gzip, bzip2, xz, tar and zip.|⚠️0.117.0|⚠️0.117.0|
 |[nu_plugin_dbus](https://github.com/devyn/nu_plugin_dbus)|0.14.0|Nushell plugin for communicating with D-Bus|⚠️0.101.0|⚠️0.101.0|
 |[nu_plugin_dcm](https://github.com/realcundo/nu_plugin_dcm)|0.8.0|A nushell plugin to parse Dicom files and DICOMweb records|⚠️0.108.0|⚠️0.108.0|
 |[nu_plugin_desktop_notifications](https://github.com/FMotalleb/nu_plugin_desktop_notifications)|0.116.0|A nushell plugin to send desktop notifications|⚠️0.116.0|⚠️0.116.0|
@@ -32,7 +32,7 @@
 |[nu_plugin_hashes](https://github.com/ArmoredPony/nu_plugin_hashes)|0.1.9|A Nushell plugin that adds 63 cryptographic hash functions from Hashes project|⚠️0.107.0|⚠️0.107.0|
 |[nu_plugin_hcl](https://github.com/Yethal/nu_plugin_hcl)|0.106.0|A nushell plugin for parsing Hashicorp Configuration Language file format|⚠️0.106.0|⚠️0.106.0|
 |[nu_plugin_highlight](https://github.com/cptpiepmatz/nu-plugin-highlight)|1.4.18+0.117.0|A nushell plugin for syntax highlighting|⚠️0.117.0|⚠️0.117.0|
-|[nu_plugin_hmac](https://github.com/fnuttens/nu_plugin_hmac)|0.27.0|A HMAC sealing plugin for Nushell|⚠️0.113.0|⚠️0.113.0|
+|[nu_plugin_hmac](https://github.com/fnuttens/nu_plugin_hmac)|0.28.0|A HMAC sealing plugin for Nushell|⚠️0.117.0|⚠️0.117.0|
 |[nu_plugin_image](https://github.com/FMotalleb/nu_plugin_image)|0.116.0|A nushell plugin to open png images in the shell and save ansi string as images (like tables or ...)|⚠️0.116.0|⚠️0.116.0|
 |[nu_plugin_inc](https://github.com/nushell/nushell/tree/main/crates/nu_plugin_inc)|{workspace: true}|A version incrementer plugin for Nushell|⛔0.0.0|⛔0.0.0|
 |[nu_plugin_input_global_listen](https://codeberg.org/Chai/nu_plugin_input_global_listen)|0.1.0|A Nushell plugin that lets you listen to keyboard input without focus|⚠️0.110.0|⚠️0.110.0|
@@ -78,4 +78,4 @@
 |[nu_plugin_zstdsep](https://github.com/kazu/seekzstdsep)|0.2.2|A Nushell plugin for seekable, separator-aware zstd files(jsonl, csv, logfmt)|⚠️0.115.1|⚠️0.115.1|
 |issue in config file for (https://github.com/casedami/nu_plugin_todu/)|0.0||⛔0.0|⛔0.0|
 
-last update at `2026-12-03 01:22:50 +00:00`
+last update at `2026-12-09 15:47:23 +00:00`
