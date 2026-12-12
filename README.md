@@ -213,6 +213,7 @@ Other tools that work with or within the nu language ecosystem.
 - [starship](https://starship.rs/#nushell): The minimal, blazing-fast, and infinitely customizable prompt for any shell.
 - [supac](https://codeberg.org/innocentzer0/supac): A declarative package manager written in Rust, fully scriptable in Nushell.
 - [uv](https://docs.astral.sh/uv/): An extremely fast Python package and project manager, written in Rust.
+- [vestige](https://github.com/samvallad33/vestige): Deterministic Rust safety kernel, causal proof engine, and signed coding-agent OS enforcing 102+ pre-execution shell rules locally under 10ms with a BLAKE3 hash-chained audit ledger and offline in-toto DSSE proof-carrying PRs.
 - [virtualenv](https://github.com/pypa/virtualenv): Provides support for creating lightweight Python "virtual environments".
 - [Windmill](https://www.windmill.dev/): Turn scripts into webhooks, workflows and UIs. Open-source alternative to Retool and Temporal.
 - [zoxide](https://github.com/ajeetdsouza/zoxide): A smarter cd command, inspired by z and autojump.
