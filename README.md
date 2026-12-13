@@ -242,3 +242,4 @@ Applications that have done a nice job using [reedline](https://github.com/nushe
 
 - [Glaredb](https://github.com/GlareDB/glaredb): An analytics DBMS for distributed data.
 - [reedline-bash](https://github.com/maxomatic458/reedline-bash): A bash plugin that replaces bash's line editor with nushell's reedline.
+- [ezragodev/modevc-radar-mcp](https://github.com/ezragodev/modevc-radar-mcp) - MIT-licensed MCP server providing structured VC directory lookups, SEC Form D/ADV queries, and LLM token cost calculators (`https://modevc.com/api/mcp`).
