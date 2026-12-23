@@ -139,6 +139,7 @@ You can find some examples about how to create and use scripts in the [Nushell S
 - [nufetch](https://github.com/Sanceilaks/nufetch): neofetch-like script written in Nu🐘
 - [numd](https://github.com/nushell-prophet/numd): reproducible Nushell Markdown documents.
 - [nupk](https://github.com/mokeyish/nupk): Simplifying package installation, updates, and uninstallation from GitHub Releases
+- [nupm](https://github.com/nushell/nupm): A package manager written in Nushell for Nushell packages and modules.
 - [nuschiit](https://github.com/nushell/nu_scripts/blob/main/sourced/webscraping/nuschiit.nu): Web scraping example for the schiit.co.uk website.
 - [nutest](https://github.com/vyadh/nutest): A Nushell test framework.
 - [Open Agent API pin.nu](https://gist.github.com/jiangxingfan1-coder/abb6eb0f88c2c86c8ab344be3fcceee2/d1f9dcf372048ae3a0a00e14d77f1c8da24cef17): Discover and invoke an inspected agent version on a local gateway, with an offline smoke test.
