@@ -154,6 +154,7 @@ You can find some examples about how to create and use scripts in the [Nushell S
 - [ultimate_extractor](https://github.com/nushell/nu_scripts/blob/main/modules/data_extraction/ultimate_extractor.nu): Function to extract archives with different extensions.
 - [vouch](https://github.com/mitchellh/vouch): A community trust management system based on explicit vouches to participate.
 - [webserver.nu](https://github.com/Jan9103/webserver.nu): A library for creating webservers.
+- [whatis.nu](https://github.com/Cole-Godfrey/whatis.nvim#in-nushell): Lists what each part of the line you're typing does with alt+k, and says what the exit code means when a program fails.
 - [wi](https://github.com/phoenixr-codes/wi): A linguist wrapper for the terminal.
 - [wolframalpha](https://github.com/nushell/nu_scripts/blob/main/sourced/api_wrappers/wolframalpha.nu): WolframAlpha API wrapper.
 
